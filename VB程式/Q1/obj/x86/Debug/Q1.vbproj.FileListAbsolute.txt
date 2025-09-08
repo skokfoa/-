@@ -16,3 +16,6 @@ C:\Users\User\Desktop\c#\test\Q1\Q1\bin\Debug\Q1.xml
 C:\Users\User\Desktop\c#\test\Q1\Q1\obj\x86\Debug\Q1.Form1.resources
 C:\Users\User\Desktop\c#\test\Q1\Q1\obj\x86\Debug\Q1.Resources.resources
 C:\Users\User\Desktop\c#\test\Q1\Q1\obj\x86\Debug\Q1.vbproj.GenerateResource.cache
+C:\Users\User\Desktop\電腦硬體裝修\VB程式\Q1\obj\x86\Debug\Q1.exe
+C:\Users\User\Desktop\電腦硬體裝修\VB程式\Q1\obj\x86\Debug\Q1.xml
+C:\Users\User\Desktop\電腦硬體裝修\VB程式\Q1\obj\x86\Debug\Q1.pdb
